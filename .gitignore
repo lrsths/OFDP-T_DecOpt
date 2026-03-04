@@ -1,0 +1,15 @@
+../.idea
+*.csv
+*.txt
+*.pdf
+*.lp
+*.npy
+*.json
+*.pth
+__pycache__/
+simulator/tsl_data/
+simulator/data_for_test_darp/
+res
+wandb
+temp
+.DS_Store
