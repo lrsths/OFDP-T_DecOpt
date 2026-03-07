@@ -1,4 +1,4 @@
-# OFDP-T: Hierarchical Reinforcement Learning for Food Delivery with Transfer
+# Enhancing Online Food Delivery with Transfer Points: A Data-Driven Decompose-Then-Optimize Approach
 
 This repository implements a hierarchical reinforcement learning framework for the **Online Food Delivery Problem with Transfer (OFDP-T)**, where couriers can consolidate orders at intermediate transfer stations to improve delivery efficiency.
 
@@ -71,34 +71,25 @@ All hyperparameters are defined in `RL_food_delivery/conf/conf.yaml`:
 | `DQN_LR` | 1e-4 | DQN learning rate |
 | `FOR_TEST` | False | Set to True for evaluation mode |
 
-## Project Structure
+## Supplementary Material
 
-```
-RL_food_delivery/
-├── agents/
-│   ├── actor_critic.py     # PPO actor-critic network
-│   ├── buffer.py           # Rollout buffer
-│   ├── double_dqn.py       # Double DQN network and replay buffer
-│   ├── lower_agent.py      # PPO-based lower-level agents (PT/TD/PD)
-│   └── upper_agent.py      # DQN-based upper-level agent
-├── conf/
-│   └── conf.yaml           # Hyperparameter configuration
-├── simulator/
-│   ├── bpc_solver.py       # Branch-price-and-cut solver (optional)
-│   ├── env.py              # Hierarchical RL environment
-│   └── rtv_solver.py       # Route-set partitioning solver (Gurobi)
-├── utils/
-│   ├── hyper_graph.py      # Feasible route group generation
-│   ├── ogap_lp.py          # OGAP-LP for ILP guidance (Gurobi)
-│   ├── order_pre.py        # Data preprocessing
-│   ├── rtv.py              # RTV graph construction
-│   └── util_funs.py        # Haversine distance, Christofides TSP, utilities
-└── main.py                 # Main training loop
-```
+Due to page limits, the following materials from the paper appendix have been deposited in this repository under [`Supplementary Material/`](Supplementary%20Material/):
+
+| File | Paper origin | Description |
+|---|---|---|
+| [`Transfer node locations.png`](Supplementary%20Material/Transfer%20node%20locations.png) | Figure in Appendix | Map showing the locations of candidate transfer nodes in the study area. |
+| [`State Diagram.pdf`](Supplementary%20Material/State%20Diagram.pdf) | Former Figure A.2 | Illustration of the state representation for the HRL agents (removed from Appendix A.8.1; the textual description remains in the paper). |
+| [`Meituan food delivery orders.pdf`](Supplementary%20Material/Meituan%20food%20delivery%20orders.pdf) | Former Figure A.5 | Peak-hour temporal distribution of food delivery orders used in experiments. |
+| [`Performance of subproblem solvers for online decision-making.pdf`](Supplementary%20Material/Performance%20of%20subproblem%20solvers%20for%20online%20decision-making.pdf) | Former Appendix C | Benchmarking results for the Gurobi RTV solver under varying problem sizes. Results are hardware-dependent; test code is included in the repository. |
+
+The **Configuration** table above (see `RL_food_delivery/conf/conf.yaml`) covers the parameter settings and experimental environment originally described in Appendices B.3 and B.5.
 
 ## Citation
 
 If you use this code, please cite the associated paper.
+
+
+
 
 ## License
 
