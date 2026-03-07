@@ -11,7 +11,7 @@ The system combines a two-level hierarchical RL agent with a Gurobi-based route-
   - `pickup-transfer` (PT): Pick up orders and deliver them to a transfer station.
   - `transfer-delivery` (TD): Collect orders from a transfer station and deliver to customers.
   - `pickup-delivery` (PD): Direct pickup-to-delivery without transfer.
-- **RTV Solver**: A Gurobi-based route-set partitioning model handles residual orders not assigned by RL agents.
+- **LAP Solver**: A Gurobi-based route-set partitioning model handles residual orders not assigned by RL agents.
 - **OGAP-LP**: An ILP guidance signal (Jaccard similarity) shapes upper-level rewards by comparing RL routes to the optimal LP solution.
 
 ## Requirements
@@ -80,7 +80,7 @@ Due to page limits, the following materials from the paper appendix have been de
 | [`Transfer node locations.png`](Supplementary%20Material/Transfer%20node%20locations.png) | Figure in Appendix | Map showing the locations of candidate transfer nodes in the study area. |
 | [`State Diagram.pdf`](Supplementary%20Material/State%20Diagram.pdf) | Former Figure A.2 | Illustration of the state representation for the HRL agents (removed from Appendix A.8.1; the textual description remains in the paper). |
 | [`Meituan food delivery orders.pdf`](Supplementary%20Material/Meituan%20food%20delivery%20orders.pdf) | Former Figure A.5 | Peak-hour temporal distribution of food delivery orders used in experiments. |
-| [`Performance of subproblem solvers for online decision-making.pdf`](Supplementary%20Material/Performance%20of%20subproblem%20solvers%20for%20online%20decision-making.pdf) | Former Appendix C | Benchmarking results for the Gurobi RTV solver under varying problem sizes. Results are hardware-dependent; test code is included in the repository. |
+| [`Performance of subproblem solvers for online decision-making.pdf`](Supplementary%20Material/Performance%20of%20subproblem%20solvers%20for%20online%20decision-making.pdf) | Former Appendix C | Benchmarking results for the Gurobi LAP solver under varying problem sizes. Results are hardware-dependent; test code is included in the repository. |
 
 The **Configuration** table above (see `RL_food_delivery/conf/conf.yaml`) covers the parameter settings and experimental environment originally described in Appendices B.3 and B.5.
 
